@@ -195,3 +195,6 @@ neverallow gmscore_app *:{
 
 # b/432072113: Allow GMSCore to read wallet properties
 get_prop(gmscore_app, wallet_prop)
+
+# DroidGuard reads the PixelPropsUtils overrides
+get_prop(gmscore_app, droidguard_override_prop)

@@ -312,3 +312,6 @@ neverallow zygote {
 
 # Zygote should not be able to access app private data.
 neverallow zygote app_data_file_type:dir ~getattr;
+
+# Reloads Build with the DroidGuard overrides
+get_prop(zygote, droidguard_override_prop)
